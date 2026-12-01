@@ -3,9 +3,8 @@ title: Project Drunken Guys - 1
 subtitle: 드렁큰 가이즈의 시작!
 createdAt: 2026-12-02
 category: toys
-draft: true
+draft: false
 ---
-
 일단 아직은 Toys에 넣어두죠.
 
 게임 기본 틀을 만들고 승리조건(별 8개 모아서 왕별 만들고 테이블 가운데로 가져가기)을 세웠습니다.  
