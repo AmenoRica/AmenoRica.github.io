@@ -16,7 +16,7 @@ test('Markdown 글·초안·부제목·작성일 및 자동 페이지 수를 빌
   for (const [id, draft] of [['diary-visible', false], ['diary-text', false], ['diary-draft', true], ['sample-diary-test', true]]) {
    writeFileSync(join(folder,`src/content/posts/${id}.md`),`---\ntitle: ${id}\ncreatedAt: "2026-10-04"\ncategory: diary\ndraft: ${draft}\n${id === 'diary-visible' ? 'subtitle: "일기 부제목"\n' : ''}---\n\nDiary body.\n${id === 'diary-visible' ? '\n![사진][cover]\n\n[cover]: /uploads/first.jpg\n' : ''}`);
   }
-  for (const [id, rating] of [['rating-zero', '0'], ['rating-half', '3.5'], ['rating-full', '5'], ['rating-null', 'null']]) {
+  for (const [id, rating] of [['rating-zero', '0'], ['rating-half', '"3.5"'], ['rating-full', '5'], ['rating-null', 'null']]) {
    writeFileSync(join(folder,`src/content/posts/${id}.md`),`---\ntitle: ${id}\ncreatedAt: \"2026-08-01\"\ncategory: diary\nrating: ${rating}\n---\nRated entry.\n`);
   }
   for (let i=0;i<30;i++) writeFileSync(join(folder,`src/content/posts/diary-count-${i}.md`),'---\ntitle: count fixture\ncreatedAt: "2026-10-04"\ncategory: diary\n---\nCount fixture.');
